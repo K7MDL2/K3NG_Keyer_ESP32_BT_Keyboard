@@ -101,7 +101,7 @@ See https://github.com/K7MDL2/K3NG_Keyer_ESP32_BT_Keyboard/wiki/Operator-Guide
    | CW speed | CC21 | Thetis scaling: `round((WPM − 1) × 2.1333)`; WPM clamped to 1–60; minimum output value 1 |
    | Master/USB playback volume | CC7 | 0–100% mapped to 0–127, rounded |
    | Sidetone volume | CC22 | 0–100% mapped to 0–127, rounded |
-   | Sidetone frequency | CC3 | 300–1000 Hz mapped to 0–127, clamped and rounded |
+   | Sidetone frequency | CC3 | 300–1200 Hz mapped to 0–127, clamped and rounded |
    | USB microphone level | CC23 | 0–100% mapped to 0–127, rounded |
 
    - Key and PTT releases use Note On messages with velocity 0, except in PTT `TOGGLE` mode.
